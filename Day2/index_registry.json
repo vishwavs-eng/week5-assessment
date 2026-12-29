@@ -1,0 +1,23 @@
+{
+  "policy.pdf": {
+    "hash": "28bbfc951657b50196a8a04b8e1a36b2989c3075b09a60643314b7af28c47827",
+    "file_name": "policy.pdf",
+    "pages": 1,
+    "created_at": "2026-12-29",
+    "last_synced_at": "2026-12-29T14:05:40.208741+00:00"
+  },
+  "leave.docx": {
+    "hash": "b616da53061a53cffc527a319b4a7e102a2c71356fa23486a5e38c2a26895f6c",
+    "file_name": "leave.docx",
+    "pages": 23,
+    "created_at": "2026-12-29",
+    "last_synced_at": "2026-12-29T14:09:35.322858+00:00"
+  },
+  "new.xlsx": {
+    "hash": "cf616fad463a34952f0d94711d5bdbc187bb0349f278abc173c1fc7cab2dc81d",
+    "file_name": "new.xlsx",
+    "pages": 2,
+    "created_at": "2026-12-29",
+    "last_synced_at": "2026-12-29T14:05:40.816993+00:00"
+  }
+}

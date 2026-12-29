@@ -1,0 +1,19 @@
+Bonus Note: Why access control must happen at retrieval time?
+
+1. Prompt la sonna LLM marandhudum:
+   Nee prompt la "HR doc ah kaatadha" nu sonnaalum, LLM sometimes
+   hallucinate panni answer pannidum. Prompt is just a request, not security.
+
+2. Retrieval time la filter panna safe:
+   Employee search pannumbodhe HR chunk ah system la irundhu
+   edukaama filter pannitta, LLM ku andha text ye theriyaadhu.
+   Theriyaadha vishayatha LLM solla mudiyaadhu.
+
+3. Example:
+   Employee: "Salary policy enna?"
+   Prompt-only: LLM HR doc ah paathu answer pannidum - LEAK!
+   Retrieval filter: HR chunk filter aagidum -> LLM ku "I don't know"
+   nu solla mattum dhaan theriyum - SAFE!
+
+4. Idhu dhaan document-level security.
+   Access control = code la, prompt la illa.
